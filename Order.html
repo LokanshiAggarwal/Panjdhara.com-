@@ -1,0 +1,118 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PANJDHARA | Order Mustard Oil</title>
+  <meta name="description" content="Order premium mustard oil with quantity selectors, cart summary, and checkout on a clean responsive page." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Courgette&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="order.css" />
+  <link rel="stylesheet" href="background.css" />
+</head>
+<body>
+  <div class="page-shell">
+    <header class="page-header">
+      <a class="brand" href="index.html">PANJDHARA</a>
+      <a class="back-link" href="index.html">🔙 Back to Home</a>
+    </header>
+
+    <main class="order-page">
+      <section class="hero-panel">
+        <div>
+          <span class="eyebrow">Order Fresh Mustard Oil</span>
+          <h1>Choose your oil, size, and quantity with easy checkout.</h1>
+          <p>Shop authentic Pure, Kacchi Ghani, and Organic mustard oil in a crisp ordering experience built for mobile and desktop.</p>
+        </div>
+        <!-- <div class="hero-note">
+          <strong>Free delivery</strong> on orders above â‚¹1,000 and easy order tracking from our Punjabi press.
+        </div> -->
+      </section>
+
+      <div class="order-layout">
+        <section class="products-section">
+          <div class="section-heading">
+            <span>Products</span>
+            <h2>Mustard Oil Collection</h2>
+          </div>
+          <div class="products-grid" id="productsGrid"></div>
+          <div class="thanks-note">Thanks For Ordering.. <br>Visit Again !!</div>
+        </section>
+
+        <section class="cart-section">
+          <div class="cart-card">
+            <div class="cart-header">
+              <h2>Shopping Cart</h2>
+              <p>Selected items appear here instantly.</p>
+            </div>
+            <div class="cart-list" id="cartList">
+              <div class="empty-cart" id="emptyCart">Your cart is empty. Add a product to get started.</div>
+            </div>
+            <div class="cart-summary">
+              <div class="summary-row">
+                <span>Grand Total</span>
+                <strong id="cartTotal">â‚¹ 0</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="checkout-card">
+            <div class="checkout-header">
+              <h2>Checkout</h2>
+              <p>Enter your delivery details and place the order.</p>
+            </div>
+            
+
+
+
+
+
+    <form id="contactForm">
+
+<div class="input-box">
+<input type="text" id="name" placeholder="Your Name" required>
+</div>    
+
+<div class="input-box">
+<input type="text" id="oiltype" placeholder="Your oil" required>
+</div>
+
+
+<div class="input-box">
+<input type="email" id="email" placeholder="Your Email" required>
+</div>
+
+<div class="input-box">
+<input type="tel" id="phone" placeholder="Phone Number" required>
+</div>
+
+<div class="input-box">
+<textarea id="address" placeholder="Your Address" required></textarea>
+</div>
+
+  <button type="submit" class="btn btn-primary">Place Order</button>
+
+</form>
+
+            <div class="confirmation-panel" id="confirmationPanel" aria-live="polite"></div>
+          </div>
+        </section>
+      </div>
+    </main>
+  </div>
+  <a
+    href="https://wa.me/918968119373?text=Hello%20PANJDHARA%2C%20I%20would%20like%20to%20place%20an%20order."
+    class="whatsapp-float"
+    aria-label="Contact PANJDHARA on WhatsApp"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M16.9 15.3c-.2-.1-1.2-.6-1.4-.7-.2-.1-.4-.1-.6.1-.2.2-.7.7-.8.8-.1.2-.3.2-.5.1-.7-.3-1.3-.6-1.8-1.1-.6-.5-1.1-1.1-1.5-1.8-.1-.2 0-.4.1-.6.1-.1.7-.8.9-1.1.1-.2.1-.4 0-.6-.1-.2-.6-1.5-.8-2.1-.2-.6-.4-.5-.6-.5h-.5c-.2 0-.4 0-.6.2-.2.2-.8.8-.8 2 0 1.2.8 2.3 1 2.5.1.2 1.7 2.8 4.2 3.8.6.2 1.1.3 1.5.4.6.1 1.2.1 1.7.1.5 0 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.1-.4-.2zM12 2a10 10 0 0 1 10 10c0 5.5-4.5 10-10 10a10 10 0 0 1-4.8-1.2L2 22l1.2-5.2A10 10 0 0 1 2 12 10 10 0 0 1 12 2z"/>
+    </svg>
+  </a>
+<script src="background.js"></script>
+  <script src="order.js"></script>
+</body>
+</html>
